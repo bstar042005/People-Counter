@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>People Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>People Entered</h1>
+
+        <h2 id="count">0</h2>
+
+        <div class="buttons">
+            <button onclick="increment()">Increment</button>
+            <button onclick="decrement()">Decrement</button>
+            <button onclick="resetCount()">Reset</button>
+        </div>
+
+        <h3>Saved Counts</h3>
+        <p id="saved-counts"></p>
+
+        <button onclick="save()">Save Count</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
